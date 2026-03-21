@@ -9,7 +9,7 @@ Put
 		Loss-> Premium -> Profit -> unlimited - premium direction <------------ Loss
 	Sell Contract	[Get Premium]
 		Loss -> Unlimited -> profit -> premium  direction ---------------> Grow
-** CALL Graph
+**CALL Graph**
   * Buy Contract [Cost 25000, Premium 100]
 ```mermaid
 ---
@@ -42,7 +42,7 @@ xychart
     line [100, 100, 100, 100, 0, -100, -200, -300, -400, -500, -600, -700]
 ```
 
-** PUT Graph
+**PUT Graph**
   * Buy Contract [Cost 25000, Premium 100]
 ```mermaid
 ---
