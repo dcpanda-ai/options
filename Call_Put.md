@@ -18,3 +18,26 @@ Break even Point -> Point at which profit starts happening.
 Profit - Cost of the Call contract
 
 
+
+Profit Loss Scenario.
+
+**Call**
+
+For Buyer the Loss is the Premium and Profit is infinite.
+For Seller the Profit is Premium and Loss is the Cost of the asset.
+
+Example:
+
+Cost of Asset => 100, Total -> 100 * 100 = 10,000
+Premium => 10, Total -> 10 * 100 = 1,000
+
+Maximum
+Buyer -> Loss -> 1,000 (in case price goes down)
+Seller -> Loss -> all the profits of his buying price - premium ( in case price become infinite)
+
+Buyer -> Profit -> Infinite - premium (in case price become infinite)
+Seller -> Profit -> Premium (if price goes down)
+
+Technically. Seller will at maximum loss get the buying price of assets + Premium and he will have to leave the profit in case of call.
+
+
